@@ -9,7 +9,7 @@ Basic Tech Stuff:
 Java (probably)
 Github will be nice
 Use libraries as needed for certain things (graphics especially)
-https://libgdx.badlogicgames.com/
+https://libgdx.badlogicgames.com/ (this one looks better to me)
 https://www.lwjgl.org/
 
 Phase 0 Goals:
